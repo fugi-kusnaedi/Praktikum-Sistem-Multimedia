@@ -1,0 +1,619 @@
+[
+  {
+    "kondisi": "terbatas",
+    "run": 1,
+    "durasi_pengukuran_s": 15.0,
+    "statistik_vlc": {
+      "input_bytes_kib": 0,
+      "input_bitrate_kbps": 0,
+      "demux_kib": 1092,
+      "demux_kbps": 34,
+      "demux_corrupted": 0,
+      "discontinuities": 0,
+      "video_decoded": 1016,
+      "frames_displayed": 514,
+      "frames_lost": 0,
+      "audio_decoded": 744,
+      "audio_played": 371,
+      "audio_lost": 0
+    },
+    "progres_pemutaran": [
+      {
+        "t": 0.5,
+        "playback_s": 0
+      },
+      {
+        "t": 1.0,
+        "playback_s": 0
+      },
+      {
+        "t": 1.5,
+        "playback_s": 0
+      },
+      {
+        "t": 2.0,
+        "playback_s": 0
+      },
+      {
+        "t": 2.5,
+        "playback_s": 0
+      },
+      {
+        "t": 3.0,
+        "playback_s": 0
+      },
+      {
+        "t": 3.5,
+        "playback_s": 1
+      },
+      {
+        "t": 4.0,
+        "playback_s": 1
+      },
+      {
+        "t": 4.5,
+        "playback_s": 1
+      },
+      {
+        "t": 5.0,
+        "playback_s": 2
+      },
+      {
+        "t": 5.5,
+        "playback_s": 2
+      },
+      {
+        "t": 6.0,
+        "playback_s": 3
+      },
+      {
+        "t": 6.5,
+        "playback_s": 4
+      },
+      {
+        "t": 7.0,
+        "playback_s": 4
+      },
+      {
+        "t": 7.5,
+        "playback_s": 4
+      },
+      {
+        "t": 8.0,
+        "playback_s": 5
+      },
+      {
+        "t": 8.5,
+        "playback_s": 6
+      },
+      {
+        "t": 9.0,
+        "playback_s": 6
+      },
+      {
+        "t": 9.5,
+        "playback_s": 7
+      },
+      {
+        "t": 10.0,
+        "playback_s": 7
+      },
+      {
+        "t": 10.5,
+        "playback_s": 7
+      },
+      {
+        "t": 11.0,
+        "playback_s": 7
+      },
+      {
+        "t": 11.5,
+        "playback_s": 7
+      },
+      {
+        "t": 12.0,
+        "playback_s": 7
+      },
+      {
+        "t": 12.5,
+        "playback_s": 7
+      },
+      {
+        "t": 13.0,
+        "playback_s": 7
+      },
+      {
+        "t": 13.5,
+        "playback_s": 7
+      },
+      {
+        "t": 14.0,
+        "playback_s": 7
+      },
+      {
+        "t": 14.5,
+        "playback_s": 7
+      },
+      {
+        "t": 15.0,
+        "playback_s": 7
+      },
+      {
+        "t": 15.569,
+        "playback_s": 7
+      }
+    ],
+    "lag_akhir_s": 8.569,
+    "plateau_stall": [
+      {
+        "playback_s": 7,
+        "mulai_t": 9.5,
+        "durasi_s": 6.069
+      }
+    ],
+    "jumlah_stall": 1,
+    "total_durasi_stall_s": 6.069,
+    "stall_terlama_s": 6.069,
+    "permintaan_http": [
+      {
+        "timestamp": "25/Dec/2026 20:41:30",
+        "method": "GET",
+        "path": "/master.m3u8",
+        "status": 200,
+        "t_s": 0
+      },
+      {
+        "timestamp": "25/Dec/2026 20:41:30",
+        "method": "GET",
+        "path": "/hls_360p/playlist.m3u8",
+        "status": 200,
+        "t_s": 0
+      },
+      {
+        "timestamp": "25/Dec/2026 20:41:30",
+        "method": "GET",
+        "path": "/hls_360p/seg_000.ts",
+        "status": 200,
+        "t_s": 0
+      },
+      {
+        "timestamp": "25/Dec/2026 20:41:37",
+        "method": "GET",
+        "path": "/hls_720p/playlist.m3u8",
+        "status": 200,
+        "t_s": 7
+      },
+      {
+        "timestamp": "25/Dec/2026 20:41:37",
+        "method": "GET",
+        "path": "/hls_720p/seg_001.ts",
+        "status": 200,
+        "t_s": 7
+      }
+    ],
+    "resolusi_teramati": [
+      "360p",
+      "720p"
+    ],
+    "varian_diminta": [
+      "360p",
+      "720p"
+    ],
+    "waktu_permintaan_720p_s": 7,
+    "log_server": "hasil/log/server_vlc_terbatas_run1.log",
+    "log_vlc": "hasil/log/vlc_terbatas_run1.log"
+  },
+  {
+    "kondisi": "terbatas",
+    "run": 2,
+    "durasi_pengukuran_s": 15.0,
+    "statistik_vlc": {
+      "input_bytes_kib": 0,
+      "input_bitrate_kbps": 0,
+      "demux_kib": 1144,
+      "demux_kbps": 27,
+      "demux_corrupted": 0,
+      "discontinuities": 0,
+      "video_decoded": 1016,
+      "frames_displayed": 514,
+      "frames_lost": 0,
+      "audio_decoded": 744,
+      "audio_played": 371,
+      "audio_lost": 0
+    },
+    "progres_pemutaran": [
+      {
+        "t": 0.5,
+        "playback_s": 0
+      },
+      {
+        "t": 1.0,
+        "playback_s": 0
+      },
+      {
+        "t": 1.5,
+        "playback_s": 0
+      },
+      {
+        "t": 2.0,
+        "playback_s": 0
+      },
+      {
+        "t": 2.501,
+        "playback_s": 0
+      },
+      {
+        "t": 3.0,
+        "playback_s": 0
+      },
+      {
+        "t": 3.5,
+        "playback_s": 1
+      },
+      {
+        "t": 4.0,
+        "playback_s": 1
+      },
+      {
+        "t": 4.5,
+        "playback_s": 2
+      },
+      {
+        "t": 5.0,
+        "playback_s": 2
+      },
+      {
+        "t": 5.5,
+        "playback_s": 2
+      },
+      {
+        "t": 6.0,
+        "playback_s": 3
+      },
+      {
+        "t": 6.5,
+        "playback_s": 3
+      },
+      {
+        "t": 7.0,
+        "playback_s": 4
+      },
+      {
+        "t": 7.5,
+        "playback_s": 5
+      },
+      {
+        "t": 8.0,
+        "playback_s": 5
+      },
+      {
+        "t": 8.5,
+        "playback_s": 6
+      },
+      {
+        "t": 9.0,
+        "playback_s": 6
+      },
+      {
+        "t": 9.5,
+        "playback_s": 7
+      },
+      {
+        "t": 10.0,
+        "playback_s": 7
+      },
+      {
+        "t": 10.5,
+        "playback_s": 7
+      },
+      {
+        "t": 11.0,
+        "playback_s": 7
+      },
+      {
+        "t": 11.5,
+        "playback_s": 7
+      },
+      {
+        "t": 12.0,
+        "playback_s": 7
+      },
+      {
+        "t": 12.5,
+        "playback_s": 7
+      },
+      {
+        "t": 13.0,
+        "playback_s": 7
+      },
+      {
+        "t": 13.5,
+        "playback_s": 7
+      },
+      {
+        "t": 14.0,
+        "playback_s": 7
+      },
+      {
+        "t": 14.5,
+        "playback_s": 7
+      },
+      {
+        "t": 15.0,
+        "playback_s": 7
+      },
+      {
+        "t": 15.564,
+        "playback_s": 7
+      }
+    ],
+    "lag_akhir_s": 8.564,
+    "plateau_stall": [
+      {
+        "playback_s": 7,
+        "mulai_t": 9.5,
+        "durasi_s": 6.064
+      }
+    ],
+    "jumlah_stall": 1,
+    "total_durasi_stall_s": 6.064,
+    "stall_terlama_s": 6.064,
+    "permintaan_http": [
+      {
+        "timestamp": "25/Dec/2026 20:41:51",
+        "method": "GET",
+        "path": "/master.m3u8",
+        "status": 200,
+        "t_s": 0
+      },
+      {
+        "timestamp": "25/Dec/2026 20:41:51",
+        "method": "GET",
+        "path": "/hls_360p/playlist.m3u8",
+        "status": 200,
+        "t_s": 0
+      },
+      {
+        "timestamp": "25/Dec/2026 20:41:51",
+        "method": "GET",
+        "path": "/hls_360p/seg_000.ts",
+        "status": 200,
+        "t_s": 0
+      },
+      {
+        "timestamp": "25/Dec/2026 20:41:58",
+        "method": "GET",
+        "path": "/hls_720p/playlist.m3u8",
+        "status": 200,
+        "t_s": 7
+      },
+      {
+        "timestamp": "25/Dec/2026 20:41:58",
+        "method": "GET",
+        "path": "/hls_720p/seg_001.ts",
+        "status": 200,
+        "t_s": 7
+      }
+    ],
+    "resolusi_teramati": [
+      "360p",
+      "720p"
+    ],
+    "varian_diminta": [
+      "360p",
+      "720p"
+    ],
+    "waktu_permintaan_720p_s": 7,
+    "log_server": "hasil/log/server_vlc_terbatas_run2.log",
+    "log_vlc": "hasil/log/vlc_terbatas_run2.log"
+  },
+  {
+    "kondisi": "terbatas",
+    "run": 3,
+    "durasi_pengukuran_s": 15.0,
+    "statistik_vlc": {
+      "input_bytes_kib": 0,
+      "input_bitrate_kbps": 0,
+      "demux_kib": 1092,
+      "demux_kbps": 29,
+      "demux_corrupted": 0,
+      "discontinuities": 0,
+      "video_decoded": 1018,
+      "frames_displayed": 514,
+      "frames_lost": 1,
+      "audio_decoded": 744,
+      "audio_played": 371,
+      "audio_lost": 0
+    },
+    "progres_pemutaran": [
+      {
+        "t": 0.5,
+        "playback_s": 0
+      },
+      {
+        "t": 1.0,
+        "playback_s": 0
+      },
+      {
+        "t": 1.5,
+        "playback_s": 0
+      },
+      {
+        "t": 2.0,
+        "playback_s": 0
+      },
+      {
+        "t": 2.5,
+        "playback_s": 0
+      },
+      {
+        "t": 3.0,
+        "playback_s": 0
+      },
+      {
+        "t": 3.5,
+        "playback_s": 0
+      },
+      {
+        "t": 4.0,
+        "playback_s": 2
+      },
+      {
+        "t": 4.5,
+        "playback_s": 2
+      },
+      {
+        "t": 5.0,
+        "playback_s": 3
+      },
+      {
+        "t": 5.5,
+        "playback_s": 3
+      },
+      {
+        "t": 6.0,
+        "playback_s": 4
+      },
+      {
+        "t": 6.5,
+        "playback_s": 4
+      },
+      {
+        "t": 7.0,
+        "playback_s": 4
+      },
+      {
+        "t": 7.5,
+        "playback_s": 4
+      },
+      {
+        "t": 8.0,
+        "playback_s": 6
+      },
+      {
+        "t": 8.5,
+        "playback_s": 6
+      },
+      {
+        "t": 9.0,
+        "playback_s": 6
+      },
+      {
+        "t": 9.5,
+        "playback_s": 7
+      },
+      {
+        "t": 10.0,
+        "playback_s": 7
+      },
+      {
+        "t": 10.5,
+        "playback_s": 8
+      },
+      {
+        "t": 11.0,
+        "playback_s": 8
+      },
+      {
+        "t": 11.5,
+        "playback_s": 8
+      },
+      {
+        "t": 12.0,
+        "playback_s": 8
+      },
+      {
+        "t": 12.501,
+        "playback_s": 8
+      },
+      {
+        "t": 13.0,
+        "playback_s": 8
+      },
+      {
+        "t": 13.5,
+        "playback_s": 8
+      },
+      {
+        "t": 14.0,
+        "playback_s": 8
+      },
+      {
+        "t": 14.5,
+        "playback_s": 8
+      },
+      {
+        "t": 15.0,
+        "playback_s": 8
+      },
+      {
+        "t": 15.565,
+        "playback_s": 8
+      }
+    ],
+    "lag_akhir_s": 7.565,
+    "plateau_stall": [
+      {
+        "playback_s": 4,
+        "mulai_t": 6.0,
+        "durasi_s": 1.5
+      },
+      {
+        "playback_s": 8,
+        "mulai_t": 10.5,
+        "durasi_s": 5.065
+      }
+    ],
+    "jumlah_stall": 2,
+    "total_durasi_stall_s": 6.565,
+    "stall_terlama_s": 5.065,
+    "permintaan_http": [
+      {
+        "timestamp": "25/Dec/2026 20:42:12",
+        "method": "GET",
+        "path": "/master.m3u8",
+        "status": 200,
+        "t_s": 0
+      },
+      {
+        "timestamp": "25/Dec/2026 20:42:12",
+        "method": "GET",
+        "path": "/hls_360p/playlist.m3u8",
+        "status": 200,
+        "t_s": 0
+      },
+      {
+        "timestamp": "25/Dec/2026 20:42:12",
+        "method": "GET",
+        "path": "/hls_360p/seg_000.ts",
+        "status": 200,
+        "t_s": 0
+      },
+      {
+        "timestamp": "25/Dec/2026 20:42:19",
+        "method": "GET",
+        "path": "/hls_720p/playlist.m3u8",
+        "status": 200,
+        "t_s": 7
+      },
+      {
+        "timestamp": "25/Dec/2026 20:42:19",
+        "method": "GET",
+        "path": "/hls_720p/seg_001.ts",
+        "status": 200,
+        "t_s": 7
+      }
+    ],
+    "resolusi_teramati": [
+      "360p",
+      "720p"
+    ],
+    "varian_diminta": [
+      "360p",
+      "720p"
+    ],
+    "waktu_permintaan_720p_s": 7,
+    "log_server": "hasil/log/server_vlc_terbatas_run3.log",
+    "log_vlc": "hasil/log/vlc_terbatas_run3.log"
+  }
+]

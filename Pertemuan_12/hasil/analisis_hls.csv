@@ -1,0 +1,4 @@
+varian,resolusi,bandwidth_master_bps,jumlah_segmen,total_durasi_s,total_ukuran_mib,bitrate_rata_kbps,bitrate_puncak_kbps,durasi_segmen_maks_s
+360p,640x360,1000000,10,58.193,6.025,868.5,1369.9,8.341667
+480p,854x480,1600000,10,58.193,9.919,1429.8,2295.9,8.341667
+720p,1280x720,2800000,10,58.193,16.586,2390.9,3919.7,8.341667

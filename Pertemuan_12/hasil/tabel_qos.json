@@ -1,0 +1,38 @@
+[
+  {
+    "kondisi": "normal",
+    "ping_latency_rata_ms": 36.808,
+    "ping_jitter_ms": 14.626,
+    "ping_packet_loss_persen": 0.0,
+    "hls_ttfb_rata_ms": 12.662,
+    "hls_ttfb_jitter_ms": 8.856,
+    "throughput_segmen_360p_mbps": 189.2992,
+    "waktu_unduh_360p_s": 0.267,
+    "rasio_unduh_media_360p": 0.0046,
+    "vlc_demux_kib": 3486.0,
+    "vlc_demux_bitrate_kbps": 1144.33,
+    "vlc_frames_lost": 0.0,
+    "vlc_audio_lost": 0.0,
+    "vlc_lag_akhir_s": 1.57,
+    "vlc_stall_total_s": 0.0,
+    "vlc_stall_terlama_s": 0.0
+  },
+  {
+    "kondisi": "terbatas",
+    "ping_latency_rata_ms": "",
+    "ping_jitter_ms": "",
+    "ping_packet_loss_persen": "",
+    "hls_ttfb_rata_ms": 6.967,
+    "hls_ttfb_jitter_ms": 1.513,
+    "throughput_segmen_360p_mbps": 1.0077,
+    "waktu_unduh_360p_s": 50.152,
+    "rasio_unduh_media_360p": 0.8618,
+    "vlc_demux_kib": 1109.33,
+    "vlc_demux_bitrate_kbps": 30.0,
+    "vlc_frames_lost": 0.33,
+    "vlc_audio_lost": 0.0,
+    "vlc_lag_akhir_s": 8.23,
+    "vlc_stall_total_s": 6.23,
+    "vlc_stall_terlama_s": 5.73
+  }
+]

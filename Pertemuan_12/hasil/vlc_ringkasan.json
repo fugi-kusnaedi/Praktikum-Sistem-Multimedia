@@ -1,0 +1,34 @@
+{
+  "normal": {
+    "input_bytes_kib": 0.0,
+    "input_bitrate_kbps": 0.0,
+    "demux_kib": 3486.0,
+    "demux_kbps": 1144.33,
+    "video_decoded": 1738.0,
+    "frames_displayed": 819.67,
+    "frames_lost": 0.0,
+    "audio_decoded": 1370.0,
+    "audio_played": 684.0,
+    "audio_lost": 0.0,
+    "lag_akhir_s": 1.57,
+    "jumlah_stall": 0.0,
+    "total_durasi_stall_s": 0.0,
+    "stall_terlama_s": 0.0
+  },
+  "terbatas": {
+    "input_bytes_kib": 0.0,
+    "input_bitrate_kbps": 0.0,
+    "demux_kib": 1109.33,
+    "demux_kbps": 30.0,
+    "video_decoded": 1016.67,
+    "frames_displayed": 514.0,
+    "frames_lost": 0.33,
+    "audio_decoded": 744.0,
+    "audio_played": 371.0,
+    "audio_lost": 0.0,
+    "lag_akhir_s": 8.23,
+    "jumlah_stall": 1.33,
+    "total_durasi_stall_s": 6.23,
+    "stall_terlama_s": 5.73
+  }
+}

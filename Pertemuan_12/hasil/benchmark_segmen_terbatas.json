@@ -1,0 +1,156 @@
+{
+  "ringkasan": {
+    "kondisi": "terbatas",
+    "jumlah_segmen_360p": 10,
+    "total_byte_360p": 6317364,
+    "total_waktu_unduh_360p_s": 50.152,
+    "total_durasi_media_360p_s": 58.193,
+    "throughput_agregat_360p_mbps": 1.0077,
+    "rasio_total_unduh_media": 0.8618,
+    "ttfb_rata_ms": 6.967,
+    "ttfb_min_ms": 4.586,
+    "ttfb_max_ms": 9.284,
+    "jitter_ttfb_ms": 1.513,
+    "rata_throughput_per_segmen_mbps": 1.0153,
+    "rasio_terburuk_unduh_media": 1.3562,
+    "uji_720p_seg_001": {
+      "path": "/hls_720p/seg_001.ts",
+      "status": 200,
+      "bytes": 2043560,
+      "ttfb_ms": 9.024,
+      "total_ms": 16295.657,
+      "body_ms": 16286.633,
+      "media_duration_s": 4.170833,
+      "throughput_mbps": 1.0032,
+      "rasio_unduh_media": 3.9071
+    }
+  },
+  "permintaan": [
+    {
+      "path": "/master.m3u8",
+      "status": 200,
+      "bytes": 263,
+      "ttfb_ms": 8.197,
+      "total_ms": 8.86,
+      "body_ms": 0.663
+    },
+    {
+      "path": "/hls_360p/playlist.m3u8",
+      "status": 200,
+      "bytes": 378,
+      "ttfb_ms": 10.016,
+      "total_ms": 10.523,
+      "body_ms": 0.507
+    },
+    {
+      "path": "/hls_360p/seg_000.ts",
+      "status": 200,
+      "bytes": 858972,
+      "ttfb_ms": 5.706,
+      "total_ms": 6839.331,
+      "body_ms": 6833.624,
+      "media_duration_s": 8.341667,
+      "throughput_mbps": 1.0047,
+      "rasio_unduh_media": 0.8199
+    },
+    {
+      "path": "/hls_360p/seg_001.ts",
+      "status": 200,
+      "bytes": 714212,
+      "ttfb_ms": 5.108,
+      "total_ms": 5656.369,
+      "body_ms": 5651.261,
+      "media_duration_s": 4.170833,
+      "throughput_mbps": 1.0101,
+      "rasio_unduh_media": 1.3562
+    },
+    {
+      "path": "/hls_360p/seg_002.ts",
+      "status": 200,
+      "bytes": 1114088,
+      "ttfb_ms": 5.827,
+      "total_ms": 8813.029,
+      "body_ms": 8807.203,
+      "media_duration_s": 8.341667,
+      "throughput_mbps": 1.0113,
+      "rasio_unduh_media": 1.0565
+    },
+    {
+      "path": "/hls_360p/seg_003.ts",
+      "status": 200,
+      "bytes": 356636,
+      "ttfb_ms": 9.284,
+      "total_ms": 2772.264,
+      "body_ms": 2762.98,
+      "media_duration_s": 4.170833,
+      "throughput_mbps": 1.0292,
+      "rasio_unduh_media": 0.6647
+    },
+    {
+      "path": "/hls_360p/seg_004.ts",
+      "status": 200,
+      "bytes": 1081940,
+      "ttfb_ms": 4.586,
+      "total_ms": 8678.683,
+      "body_ms": 8674.097,
+      "media_duration_s": 8.341667,
+      "throughput_mbps": 0.9973,
+      "rasio_unduh_media": 1.0404
+    },
+    {
+      "path": "/hls_360p/seg_005.ts",
+      "status": 200,
+      "bytes": 493312,
+      "ttfb_ms": 5.962,
+      "total_ms": 3949.04,
+      "body_ms": 3943.079,
+      "media_duration_s": 4.170833,
+      "throughput_mbps": 0.9994,
+      "rasio_unduh_media": 0.9468
+    },
+    {
+      "path": "/hls_360p/seg_006.ts",
+      "status": 200,
+      "bytes": 1066900,
+      "ttfb_ms": 7.667,
+      "total_ms": 8557.362,
+      "body_ms": 8549.695,
+      "media_duration_s": 8.341667,
+      "throughput_mbps": 0.9974,
+      "rasio_unduh_media": 1.0259
+    },
+    {
+      "path": "/hls_360p/seg_007.ts",
+      "status": 200,
+      "bytes": 245152,
+      "ttfb_ms": 8.143,
+      "total_ms": 1846.655,
+      "body_ms": 1838.512,
+      "media_duration_s": 4.170833,
+      "throughput_mbps": 1.062,
+      "rasio_unduh_media": 0.4428
+    },
+    {
+      "path": "/hls_360p/seg_008.ts",
+      "status": 200,
+      "bytes": 266396,
+      "ttfb_ms": 8.663,
+      "total_ms": 2109.758,
+      "body_ms": 2101.095,
+      "media_duration_s": 4.170833,
+      "throughput_mbps": 1.0101,
+      "rasio_unduh_media": 0.5058
+    },
+    {
+      "path": "/hls_360p/seg_009.ts",
+      "status": 200,
+      "bytes": 119756,
+      "ttfb_ms": 8.729,
+      "total_ms": 929.035,
+      "body_ms": 920.306,
+      "media_duration_s": 3.971956,
+      "throughput_mbps": 1.0312,
+      "rasio_unduh_media": 0.2339
+    }
+  ]
+}

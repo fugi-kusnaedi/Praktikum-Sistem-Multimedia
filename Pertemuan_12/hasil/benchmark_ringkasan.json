@@ -1,0 +1,54 @@
+{
+  "normal": {
+    "kondisi": "normal",
+    "jumlah_segmen_360p": 10,
+    "total_byte_360p": 6317364,
+    "total_waktu_unduh_360p_s": 0.267,
+    "total_durasi_media_360p_s": 58.193,
+    "throughput_agregat_360p_mbps": 189.2992,
+    "rasio_total_unduh_media": 0.0046,
+    "ttfb_rata_ms": 12.662,
+    "ttfb_min_ms": 6.782,
+    "ttfb_max_ms": 31.147,
+    "jitter_ttfb_ms": 8.856,
+    "rata_throughput_per_segmen_mbps": 175.8014,
+    "rasio_terburuk_unduh_media": 0.0057,
+    "uji_720p_seg_001": {
+      "path": "/hls_720p/seg_001.ts",
+      "status": 200,
+      "bytes": 2043560,
+      "ttfb_ms": 6.912,
+      "total_ms": 69.283,
+      "body_ms": 62.371,
+      "media_duration_s": 4.170833,
+      "throughput_mbps": 235.9667,
+      "rasio_unduh_media": 0.0166
+    }
+  },
+  "terbatas": {
+    "kondisi": "terbatas",
+    "jumlah_segmen_360p": 10,
+    "total_byte_360p": 6317364,
+    "total_waktu_unduh_360p_s": 50.152,
+    "total_durasi_media_360p_s": 58.193,
+    "throughput_agregat_360p_mbps": 1.0077,
+    "rasio_total_unduh_media": 0.8618,
+    "ttfb_rata_ms": 6.967,
+    "ttfb_min_ms": 4.586,
+    "ttfb_max_ms": 9.284,
+    "jitter_ttfb_ms": 1.513,
+    "rata_throughput_per_segmen_mbps": 1.0153,
+    "rasio_terburuk_unduh_media": 1.3562,
+    "uji_720p_seg_001": {
+      "path": "/hls_720p/seg_001.ts",
+      "status": 200,
+      "bytes": 2043560,
+      "ttfb_ms": 9.024,
+      "total_ms": 16295.657,
+      "body_ms": 16286.633,
+      "media_duration_s": 4.170833,
+      "throughput_mbps": 1.0032,
+      "rasio_unduh_media": 3.9071
+    }
+  }
+}

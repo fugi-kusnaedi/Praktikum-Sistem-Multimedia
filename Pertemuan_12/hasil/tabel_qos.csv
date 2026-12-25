@@ -1,0 +1,3 @@
+kondisi,ping_latency_rata_ms,ping_jitter_ms,ping_packet_loss_persen,hls_ttfb_rata_ms,hls_ttfb_jitter_ms,throughput_segmen_360p_mbps,waktu_unduh_360p_s,rasio_unduh_media_360p,vlc_demux_kib,vlc_demux_bitrate_kbps,vlc_frames_lost,vlc_audio_lost,vlc_lag_akhir_s,vlc_stall_total_s,vlc_stall_terlama_s
+normal,36.808,14.626,0.0,12.662,8.856,189.2992,0.267,0.0046,3486.0,1144.33,0.0,0.0,1.57,0.0,0.0
+terbatas,,,,6.967,1.513,1.0077,50.152,0.8618,1109.33,30.0,0.33,0.0,8.23,6.23,5.73

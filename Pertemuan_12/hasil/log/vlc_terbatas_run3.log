@@ -1,0 +1,2 @@
+[h264 @ 0xb4000070dda53290] Reinit context to 640x368, pix_fmt: yuv420p
+[h264 @ 0xb4000070dda6b6b0] Reinit context to 1280x720, pix_fmt: yuv420p

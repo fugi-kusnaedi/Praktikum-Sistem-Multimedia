@@ -1,0 +1,22 @@
+Server throttling aktif!
+Batas bandwidth: 1 Mbps
+Alamat: http://127.0.0.1:8000
+127.0.0.1 - - [25/Dec/2026 20:39:27] "GET /master.m3u8 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 20:39:27] "GET /hls_360p/playlist.m3u8 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 20:39:27] "GET /hls_360p/seg_000.ts HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 20:39:29] code 404, message File not found
+127.0.0.1 - - [25/Dec/2026 20:39:29] "GET /health HTTP/1.1" 404 -
+127.0.0.1 - - [25/Dec/2026 20:39:33] "GET /hls_360p/seg_001.ts HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 20:39:39] "GET /hls_360p/seg_002.ts HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 20:39:48] "GET /hls_360p/seg_003.ts HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 20:39:51] "GET /hls_360p/seg_004.ts HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 20:39:59] code 404, message File not found
+127.0.0.1 - - [25/Dec/2026 20:39:59] "GET /health HTTP/1.1" 404 -
+127.0.0.1 - - [25/Dec/2026 20:39:59] "GET /hls_360p/seg_005.ts HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 20:40:03] "GET /hls_360p/seg_006.ts HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 20:40:12] "GET /hls_360p/seg_007.ts HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 20:40:14] "GET /hls_360p/seg_008.ts HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 20:40:16] "GET /hls_360p/seg_009.ts HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 20:40:17] "GET /hls_720p/seg_001.ts HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 20:40:29] code 404, message File not found
+127.0.0.1 - - [25/Dec/2026 20:40:29] "GET /health HTTP/1.1" 404 -
